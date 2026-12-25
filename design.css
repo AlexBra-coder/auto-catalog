@@ -1,4 +1,4 @@
-@import url('style.css');
+@import url('./style.css?v=23');
 
 .expert-check{background:radial-gradient(ellipse at top right,rgba(129,140,248,.15),transparent 62%),#161b24;color:#f8fafc;border-radius:16px;border-top:3px solid #c8102e;padding:22px;box-shadow:0 14px 30px rgba(15,23,42,.16)}
 .expert-badge{display:inline-block;margin:0 0 12px;padding:5px 9px;border-radius:6px;background:#ffffff12;color:#f8fafc;font-size:.75rem;font-weight:700;letter-spacing:.06em}
@@ -18,10 +18,11 @@
 .desktop-messengers{display:none}
 
 @media (min-width: 769px){
-  html{scrollbar-gutter:stable;overflow-y:scroll;scroll-padding-top:87px}
+  html{scrollbar-gutter:stable;scroll-padding-top:87px}
+  body{overflow-x:clip;overflow-y:visible}
   #header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #e2e8f0}
   #header > .top,#rates{width:100%;max-width:1200px;margin:0 auto;padding-inline:24px}
-  #header > .top{height:86px;padding-block:0}
+  #header > .top{display:flex;align-items:center;justify-content:space-between;height:86px;padding-block:0}
   #rates{height:46px;padding-block:0;flex-wrap:nowrap;background:#fff}
   .expert-check{display:grid;grid-template-columns:1.45fr 1fr;gap:36px;align-items:center;padding:32px 36px}
   .expert-info,.expert-contact,.expert-desktop-copy,.expert-benefits,.expert-contact-label{display:block}
@@ -176,7 +177,7 @@ footer{background:#151c28;color:#fff}.foot{min-height:96px}
 body{background:linear-gradient(180deg,#f8fafc,var(--bg) 680px)}
 header{background:#fff;box-shadow:0 3px 18px #1017240c}
 .logo span{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border-radius:.35em;background:var(--accent);color:#fff;vertical-align:middle}
-.hero{background-image:linear-gradient(90deg,#101724f7 0%,#101724cb 48%,#10172426 100%),url('images/hero.jpg');box-shadow:0 16px 40px #10172420}
+.hero{background-image:linear-gradient(90deg,#101724f7 0%,#101724cb 48%,#10172426 100%),url('./images/hero.jpg'),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85');box-shadow:0 16px 40px #10172420}
 .hero h1{text-shadow:0 4px 22px #0008}
 .hero em{color:#fff}
 .hero .secondary{border:1px solid #ffffff75;border-radius:8px;background:#10172485;padding-inline:16px}
