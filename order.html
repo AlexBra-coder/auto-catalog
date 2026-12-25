@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Расчёт и контакты — Триазиум Авто</title><link rel="stylesheet" href="design.css?v=22"><script defer src="app.js?v=21"></script></head>
+<body data-page="order">
+<header id="header"></header>
+<main class="wrap section">
+  <p class="eyebrow">ПОДБОР / РАСЧЁТ</p>
+  <h1>Рассчитать стоимость</h1>
+  <p class="lead">Укажите параметры автомобиля — сайт сформирует готовую заявку для мгновенной отправки менеджеру в мессенджер.</p>
+  <div class="order-layout">
+    <form id="order" class="form">
+      <label>Марка и модель<input name="model" placeholder="Например, Toyota Corolla" maxlength="100" required></label>
+      <div>
+        <label>Бюджет, ₽<input name="budget" inputmode="numeric" pattern="[0-9 ]*[1-9][0-9 ]*" placeholder="2 000 000" required></label>
+        <div class="budget-presets" role="group" aria-label="Быстрый выбор бюджета">
+          <button type="button" data-budget="1500000">1,5 млн</button>
+          <button type="button" data-budget="2500000">2,5 млн</button>
+          <button type="button" data-budget="3500000">3,5 млн</button>
+          <button type="button" data-budget="4000000">4+ млн</button>
+        </div>
+      </div>
+      <label>Ваше имя<input name="customer" autocomplete="name" required maxlength="80"></label>
+      <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (999) 000-00-00" required title="Введите телефон с 7–15 цифрами"></label>
+      <label class="form-wide">Пожелания или ссылка на авто (необязательно)<textarea name="preferences" rows="2" maxlength="500"></textarea></label>
+      <label class="consent"><input type="checkbox" name="consent" required><span>Я даю согласие на обработку персональных данных согласно <a href="privacy.html">Политике конфиденциальности</a></span></label>
+      <div class="order-messengers form-wide" role="group" aria-label="Мессенджер для заявки">
+        <button type="button" data-messenger="WhatsApp" aria-pressed="true">WhatsApp</button>
+        <button type="button" data-messenger="Telegram" aria-pressed="false">Telegram</button>
+        <button type="button" data-messenger="MAX" aria-pressed="false">MAX</button>
+      </div>
+      <button class="button form-wide" type="submit">Отправить заявку в WhatsApp</button>
+      <p class="order-toast" role="status"></p>
+    </form>
+    <section class="order-summary"><h2>Что входит в расчёт</h2>
+      <ul>
+        <li><strong>Выкуп и логистика</strong> — оплата лота, фрахт и доставка до Владивостока.</li>
+        <li><strong>Таможенное оформление</strong> — пошлина, утильсбор, СБКТС и ЭПТС.</li>
+        <li><strong>Доставка по РФ</strong> — автовоз или ЖД до вашего города рассчитываем отдельно.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer id="footer"></footer>
+</body>
+</html>

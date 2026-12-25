@@ -1,0 +1,43 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Каталог — Триазиум Авто</title><link rel="stylesheet" href="design.css?v=22"><script defer src="app.js?v=21"></script></head><body data-page="catalog"><header id="header"></header><main class="wrap section"><p class="eyebrow">КАТАЛОГ</p><h1>Примеры авто под заказ</h1><p class="lead">Цены ориентировочные и не являются офертой. Итоговая стоимость зависит от автомобиля и города получения.</p><div id="filters" class="filters" aria-label="Фильтр по стране"></div>
+<div class="catalog-tools"><label>Поиск по модели<input id="model-search" type="search" placeholder="Например, Mazda CX-5"></label><label>Бюджет до Владивостока<select id="catalog-budget"><option value="">Любой</option><option value="500000">До 0,5 млн ₽</option><option value="1000000">До 1 млн ₽</option><option value="1500000">До 1,5 млн ₽</option><option value="2000000">До 2 млн ₽</option><option value="2500000">До 2,5 млн ₽</option><option value="3000000">До 3 млн ₽</option><option value="3500000">До 3,5 млн ₽</option><option value="4000000">До 4 млн ₽</option></select></label></div>
+<p>Фильтр по бюджету показывает только модели с указанной ориентировочной ценой.</p>
+<style>
+  #catalog-pricing-link{display:none}
+  @media (min-width: 769px){
+    [data-page="catalog"] main > h1{font-size:38px;line-height:1.15;margin-bottom:10px}
+    .catalog-results-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+    #catalog-count{margin:0;color:#475569}
+    #catalog-pricing-link{
+      display:inline-flex;align-items:center;gap:6px;padding:8px 16px;
+      background:#161b24;border:1px solid rgba(255,255,255,.12);border-radius:999px;
+      font-size:13px;font-weight:500;color:#fff;text-decoration:none;
+      box-shadow:0 4px 12px rgba(15,23,42,.12);
+    }
+    #catalog-pricing-link::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#c8102e}
+    #catalog-pricing-link:hover{border-color:#c8102e}
+    #catalog-pricing-link:focus-visible{outline:2px solid #c8102e;outline-offset:3px}
+    #catalog-pricing{scroll-margin-top:24px}
+  }
+</style>
+<div class="catalog-results-bar">
+  <p id="catalog-count" role="status"></p>
+  <a id="catalog-pricing-link" href="#catalog-pricing">Как формируется итоговая стоимость <span aria-hidden="true">↓</span></a>
+</div>
+<div id="cars" class="grid"></div>
+<button id="catalog-more" class="button" type="button" aria-controls="cars" hidden></button>
+<section id="catalog-pricing" class="catalog-pricing" aria-labelledby="catalog-pricing-title" tabindex="-1">
+  <h2 id="catalog-pricing-title">Как формируется итоговая стоимость автомобиля</h2>
+  <p class="catalog-pricing-intro">В каталоге указаны ориентировочные цены для популярных моделей. Мы не фиксируем жёсткую итоговую сумму в договоре заранее, так как покупка за рубежом и таможенное оформление проходят поэтапно — в договоре закрепляются наша комиссия и прозрачный порядок расчётов. Итоговая стоимость зависит от четырёх ключевых факторов:</p>
+  <ul class="catalog-pricing-factors">
+    <li><h3>Торги и состояние лота</h3><p>Финальная ставка на аукционе или цена на площадке продавца, год выпуска, реальный пробег, аукционная оценка и комплектация конкретного автомобиля.</p></li>
+    <li><h3>Курс валют в день платежа</h3><p>Оплата за автомобиль, фрахт и таможенные пошлины производятся по актуальному банковскому курсу и курсу ЦБ РФ на момент проведения каждого платежа.</p></li>
+    <li><h3>Таможня и утилизационный сбор</h3><p>Размер пошлины напрямую зависит от возраста авто (проходной 3–5 лет или старше), объёма и мощности двигателя.</p></li>
+    <li><h3>Доставка в ваш регион</h3><p>Базовый расчёт приведён до Владивостока; при необходимости мы организуем и добавим в расчёт отправку автовозом или по железной дороге до вашего города.</p></li>
+  </ul>
+  <div class="catalog-pricing-action">
+    <p>Перед покупкой каждого лота мы делаем детальный расчёт по текущему курсу и согласовываем с вами максимальную ставку. В каталоге представлена лишь малая часть моделей — подберём любой автомобиль под ваш бюджет.</p>
+    <a class="button" href="order.html">Рассчитать свой вариант</a>
+  </div>
+</section>
+<button id="catalog-back" class="button" type="button" aria-label="Наверх, к фильтрам" hidden>↑</button>
+</main><footer id="footer"></footer></body></html>
